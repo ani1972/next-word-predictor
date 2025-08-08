@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Next Word Predictor</title>
+</head>
+<body>
+    <h1>Next Word Predictor (N-gram Model)</h1>
+    <form method="POST">
+  <label>Enter a sentence:</label><br>
+  <input type="text" name="input_text" required><br><br>
+  <input type="submit" value="Predict">
+</form>
+
+{% if prediction is not none %}
+  <h2>Predicted next word: {{ prediction }}</h2>
+{% endif %}
+</body>
+</html>
+
